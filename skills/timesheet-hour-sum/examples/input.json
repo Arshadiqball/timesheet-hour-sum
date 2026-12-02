@@ -1,0 +1,13 @@
+{
+  "rows": [
+    {
+      "name": "Monday",
+      "amount": 8
+    },
+    {
+      "name": "Tuesday",
+      "amount": 6
+    }
+  ],
+  "total": 14
+}
